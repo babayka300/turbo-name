@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #E0E5E8;
+}
+
+img.logo {
+    height: 200px;
+    float: left;
+}
+
+header {
+    background-color: #DD8607;
+
+    box-shadow: 0 0 20px rgba(0, 0, 0, .3)
+}
+
+div.container {
+    background-color: #DD8607;
+    width: 100%;
+    max-width: 1024px;
+    margin: 0 auto;
+    padding: 10px 14px;
+}
+
+div.container:after{
+    content: "";
+    clear: both;
+    display: table;
+}
+
+nav {
+    float: right;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    text-decoration: none;
+    line-height: 200px;
+    margin: 0 10px;
+    font-size: 28px;
+    font-weight: 400;
+    color: #401600;
+    
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #943A02;
+}
+
+section {
+    width: 100%;
+    max-width: 1024px;
+    margin: 0 auto;
+}
+.item{
+    margin: 20px 0;
+    background-color: #DD8607;
+      box-shadow: 0 0 20px rgba(0, 0, 0, .3);
+      padding: 8px 12px;
+      
+
+
+}
+.btn{
+    background-color: chocolate;
+color: black;
+    border: 2px solid black;
+    border-radius: 5%;
+   
+   
+}
+.btn1{
+    background-color: rgb(255, 255, 255);
+    color: black;
+    border: 2px solid black;
+    border-radius: 5%;
+   margin: 0 auto;
+   width: max-content;
+   font-size: 16px;
+   padding: 6px 12px;
+}
+.image1{
+    height: 200px;
+    width: 200px;
+
+}
+.search{
+margin: 10px 10px;
+}
+.text1{
+  font-weight: 10px;
+}
+.btn1:hover{
+    background-color: rgb(197, 197, 197);
+}
+.btn:hover{
+     background-color: rgb(175, 87, 23);
+}
+#abama{
+    margin: 15px 0;
+}
+.tuxt{
+    font-weight: 200;
+}
+.send1{
+    font-size: 10px 20px;
+}
+#login{
+    padding: 10px 10px;
+}
+.login{
+    margin: 10px 0;
+}
